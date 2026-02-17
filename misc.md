@@ -164,3 +164,12 @@ end
   # delete '/pets/:id', to: 'pets#destroy'
 
   resources :pets, only: [:index, :show, :new, :create, :destroy]
+
+<!-- bootstrap head -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+<!-- generate simple form -->
+
+bundle install
+rails generate simple_form:install --bootstrap
