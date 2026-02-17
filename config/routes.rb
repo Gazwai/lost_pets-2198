@@ -6,13 +6,20 @@ Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
 
   # CRUD Routes
-  # See all pets
+  # # See all pets
+  # get "pets", to: "pets#index"
 
-  # form
+  # # form
+  # get "pets/new", to: "pets#new", as: :new_pet
 
-  # create the instance
+  # # create the instance
+  # post "pets", to: "pets#create"
 
-  # See one pet
+  # # See one pet
+  # get "pets/:id", to: "pets#show", as: :pet
 
-  # Return a pet
+  # # Return a pet
+  # delete "pets/:id", to: "pets#destroy"
+
+  resources :pets, only: [:index, :show, :new, :create, :destroy] # rubocop:disable Layout/SpaceInsideArrayLiteralBrackets
 end

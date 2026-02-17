@@ -1,0 +1,11 @@
+<div class="container mt-5">
+  <h1><%= @pet.name %> <small>(<%= @pet.species %>)</small></h1>
+  <ul>
+    <li>Address: <%= @pet.address %></li>
+    <li>Found on: <%= @pet.found_on %></li>
+  </ul>
+  <br>
+  <%= link_to "Found #{@pet.name}", pet_path(@pet), data: { turbo_method: :delete, turbo_confirm: "Are your sure?" } %>
+  <br>
+  <%= link_to "Back to all pets", pets_path %>
+</div>
